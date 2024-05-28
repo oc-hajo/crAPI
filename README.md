@@ -12,6 +12,7 @@ know more about crAPI, please check [crAPI's overview][overview].
 
 ### Application Workflow (Happy Path)
 
+<<<<<<< HEAD
 After setting up crAPI, it is recommended to follow the intended user workflow
 to understand how the application is supposed to work before attempting any
 security challenges.
@@ -24,6 +25,13 @@ security challenges.
 You'll need to have Docker and docker compose installed and running on your host system. Also, the version of docker compose should be `1.27.0` or above. Check your docker compose version using:
 ```
 docker compose version
+=======
+You'll need to have Docker and docker-compose installed and running on your host system. Also, the version of docker-compose should be `1.27.0` or above. Check your docker-compose version using:
+```bash
+docker compose version
+deploy/docker/build-all.sh
+docker compose -f deploy/docker/docker-compose.yml --compatibility up -d
+>>>>>>> fc6c7b3 (added secret endpoints)
 ```
 
 **Upgrade your docker compose version if you get errors like**
