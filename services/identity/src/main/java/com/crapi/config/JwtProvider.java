@@ -194,10 +194,6 @@ public class JwtProvider {
       log.debug("JWT valid?: " + valid);
       return valid;
 
-      valid = signedJWT.verify(verifier);
-      log.warn("JWT valid?: " + valid);
-      return valid;
-
     } catch (ParseException e) {
       try {
         PlainJWT jwt = PlainJWT.parse(authToken);
