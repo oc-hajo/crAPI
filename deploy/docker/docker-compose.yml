@@ -292,7 +292,7 @@ services:
       resources:
         limits:
           cpus: '0.3'
-          memory: 128M
+          memory: 512M
 
   chromadb:
     container_name: chromadb
